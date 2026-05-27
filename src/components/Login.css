@@ -1,0 +1,29 @@
+.main{
+    display: flex;
+    flex-direction: column;
+    margin: 40px auto;
+    background-color: aliceblue;
+    padding: 30px;
+    gap: 20px;
+    border-radius: 4px;
+}
+
+.main form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.main h1,
+.main label{
+    color: black;
+}
+
+#btn{
+    color: aliceblue;
+    background-color: black;
+    width: 100px;
+    margin-left: 38px;
+    border-radius: 10px;
+    border: none;
+}
